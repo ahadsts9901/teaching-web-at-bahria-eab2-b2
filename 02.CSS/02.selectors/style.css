@@ -1,0 +1,37 @@
+* {
+    color: rgb(242, 255, 0);
+    background-color: rgb(33, 33, 1);
+}
+
+h1 {
+    color: rgb(12, 126, 161);
+}
+
+#ayan {
+    color: rgb(247, 106, 221);
+}
+
+#rao {
+    color: aqua;
+    background-color: black;
+}
+
+#bilal {
+    color: rgb(120, 82, 12);
+    background-color: aqua;
+}
+
+.hasnain {
+    color: blue;
+    background-color: rgb(255, 244, 229);
+}
+
+.maaz {
+    color: black;
+    background-color: gold;
+}
+
+.sarim {
+    color: rgb(0, 128, 36);
+    background-color: rgb(192, 255, 216);
+}
